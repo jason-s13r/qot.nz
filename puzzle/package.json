@@ -2,11 +2,10 @@
   "name": "puzzle",
   "private": true,
   "scripts": {
-    "build": "parcel build index.html",
+    "build": "vite build && cp images.js dist/images.js",
     "preview": "wrangler dev"
   },
   "devDependencies": {
-    "parcel": "^2.16.4",
     "vite": "^8.3.6"
   }
 }
