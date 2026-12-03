@@ -2,7 +2,7 @@
   "name": "puzzle",
   "private": true,
   "scripts": {
-    "build": "vite build",
+    "build": "vite build && cp images.js dist/images.js",
     "preview": "wrangler dev"
   },
   "devDependencies": {
