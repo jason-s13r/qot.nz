@@ -35,7 +35,8 @@ env:
       {"dir": "puzzle", "branch": "cf-picture-puzzle"}
     ]
   # Files outside a site's folder that still change what it builds.
-  SHARED: package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json .node-version
+  #SHARED: package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json .node-version
+  SHARED: .node-version
 
 jobs:
   plan:
